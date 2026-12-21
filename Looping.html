@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Objek document & Cek Bilangan</title>
+  <script language="JavaScript">
+    // Fungsi dari program pertama (Cek Ganjil/Genap)
+    function test() {
+      var val1 = document.kirim.T1.value;
+      if (val1 % 2 == 0) {
+        document.kirim.T2.value = "bilangan genap";
+      } else {
+        document.kirim.T2.value = "bilangan ganjil";
+      }
+    }
+
+    // Fungsi dari program kedua (Ubah Warna Latar & Teks)
+    function ubahWarnaLB(warna) {
+      document.bgColor = warna;
+    }
+    function ubahWarnaLD(warna) {
+      document.fgColor = warna;
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Bagian Program 1: Form Cek Bilangan -->
+  <form method="POST" name="kirim">
+    <p>
+      BIL <input type="text" name="T1" size="20">
+      MERUPAKAN BIL <input type="text" name="T2" size="20">
+    </p>
+    <p>
+      <input type="button" value="TEBAK" name="B1" onclick="test()">
+    </p>
+  </form>
+
+  <hr>
+
+  <!-- Bagian Program 2: Form Ubah Warna -->
+  <h1>TES</h1>
+  <form>
+    <input type="button" value="Latar Belakang Hijau" onclick="ubahWarnaLB('GREEN')">
+    <input type="button" value="Latar Belakang Putih" onclick="ubahWarnaLB('WHITE')">
+    <input type="button" value="Teks Kuning" onclick="ubahWarnaLD('YELLOW')">
+  </form>
+</body>
+</html>
+onClick = "ubahWarnaLD(„YELLOW")">
+<INPUT TYPE = "BUTTON"
+VALUE = "Teks Biru"
+onClick = "ubahWarnaLD(,,BLUE")>
+</FORM> TIF FT UNIPMA
