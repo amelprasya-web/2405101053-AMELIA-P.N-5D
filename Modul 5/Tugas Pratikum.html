@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Portofolio Amelia</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f1f5;
+        }
+
+        /* HEADER */
+        .header {
+            background: #d63384;
+            color: white;
+            padding: 28px 8%;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 30px;
+            letter-spacing: 3px;
+        }
+
+        .header p {
+            margin-bottom: 0;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        /* NAVIGASI */
+        .navigasi {
+            background-color: #a61e68;
+            padding: 12px 8%;
+            text-align: right;
+        }
+
+        .navigasi a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            margin-left: 5px;
+            font-size: 13px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .navigasi a:hover {
+            background-color: white;
+            color: #d63384;
+        }
+
+        /* BANNER */
+        .banner {
+            height: 310px;
+            position: relative;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(80, 0, 50, 0.7),
+                    rgba(5, 15, 32, 0.1)
+                ),
+                url("https://images.unsplash.com/photo-1786513426338-f9de21c2315e?q=80&w=1931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D")
+                center / cover;
+        }
+
+        .banner-content {
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            transform: translateY(-50%);
+            color: white;
+        }
+
+        .banner-content span {
+            color: #ffb6d9;
+            font-size: 13px;
+            letter-spacing: 4px;
+        }
+
+        .banner-content h2 {
+            font-size: 38px;
+            margin: 15px 0;
+        }
+
+        .banner-content p {
+            font-size: 15px;
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 84%;
+            margin: 35px auto;
+            display: flex;
+            gap: 3%;
+            align-items: stretch;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 29%;
+            background-color: #8f2864;
+            color: white;
+            padding: 30px 25px;
+            border-radius: 12px;
+        }
+
+        .profile {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 20px;
+            border: 3px solid #ffb6d9;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .garis {
+            width: 55px;
+            height: 3px;
+            background-color: #ffb6d9;
+            margin: 15px auto 25px;
+        }
+
+        .sidebar p {
+            font-size: 14px;
+            color: #fce4f1;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .sidebar-info {
+            border-top: 1px solid #e8a1c5;
+            margin-top: 25px;
+            padding-top: 15px;
+            font-size: 13px;
+        }
+
+        /* MAIN */
+        .main {
+            width: 68%;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .section-label {
+            color: #d63384;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .main h2 {
+            font-size: 27px;
+            color: #a61e68;
+            margin: 12px 0;
+        }
+
+        .intro {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* PENDIDIKAN */
+        .pendidikan {
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .pendidikan a {
+            display: block;
+            flex: 1 1 100px;
+            background-color: #fce4f1;
+            color: #a61e68;
+            text-align: center;
+            text-decoration: none;
+            padding: 20px 10px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .pendidikan a:hover {
+            background-color: #d63384;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .pendidikan small {
+            display: block;
+            font-size: 11px;
+            margin-top: 8px;
+        }
+
+        .cerita {
+            margin-top: 30px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .cerita h3 {
+            color: #a61e68;
+        }
+
+        /* KONTAK */
+        .kontak {
+            background-color: #fce4f1;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 25px;
+            color: #555;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #a61e68;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                flex-direction: column;
+            }
+
+            .sidebar,
+            .main {
+                width: 100%;
+            }
+
+            .navigasi {
+                text-align: center;
+            }
+
+            .navigasi a {
+                padding: 10px;
+                margin: 2px;
+            }
+
+            .banner-content h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>MY PORTOFOLIO</h1>
+        <p>PERSONAL WEBSITE AMELIA</p>
+    </div>
+
+    <!-- NAVIGASI -->
+    <div class="navigasi">
+        <a href="#home">HOME</a>
+        <a href="#profil">PROFIL</a>
+        <a href="#pendidikan">PENDIDIKAN</a>
+        <a href="#kontak">KONTAK</a>
+    </div>
+
+    <!-- BANNER -->
+    <div class="banner" id="home">
+        <div class="banner-content">
+            <span>WELCOME TO MY WEBSITE</span>
+            <h2>This Is My Story.</h2>
+            <p>A little space to share who I am and what I do.</p>
+        </div>
+    </div>
+
+    <!-- KONTEN UTAMA -->
+    <div class="container">
+
+        <!-- SIDEBAR PROFIL -->
+        <div class="sidebar" id="profil">
+
+            <div class="profile">
+                <img
+                    src="c:\Users\Lenovo\Downloads\WhatsApp Image 2026-12-22 at 11.07.07.jpeg"
+                    alt="Foto Profil Amelia">
+            </div>
+
+            <h2>TENTANG AKU</h2>
+
+            <div class="garis"></div>
+
+            <p>
+                Nama saya Amelia PrasytiaNingsih.
+                Saat ini saya merupakan mahasiswa Teknik
+                Informatika di Universitas PGRI Madiun.
+                Saya suka mencoba hal-hal baru, tertarik
+                dengan teknologi, dan senang mengeksplorasi
+                sesuatu yang belum pernah saya pelajari.
+                Di luar perkuliahan, saya juga punya
+                pengalaman mengikuti kegiatan organisasi
+                dan kepanitiaan kampus.
+            </p>
+
+            <div class="sidebar-info">
+                PERSONAL PROFILE
+            </div>
+
+        </div>
+
+        <!-- KONTEN PENDIDIKAN -->
+        <div class="main">
+
+            <span class="section-label">
+                MY EDUCATION
+            </span>
+
+            <h2>Perjalanan Pendidikan</h2>
+
+            <p class="intro">
+                Dari ruang kelas ke ruang kehidupan,
+                setiap langkah menyimpan cerita dan
+                setiap masa meninggalkan jejak.
+            </p>
+
+            <div class="pendidikan" id="pendidikan">
+
+                <a href="#sd">
+                    SD
+                    <small>Dasar</small>
+                </a>
+
+                <a href="#smp">
+                    SMP
+                    <small>Menengah</small>
+                </a>
+
+                <a href="#sma">
+                    SMK
+                    <small>Atas</small>
+                </a>
+
+                <a href="#s1">
+                    S1
+                    <small>Perguruan Tinggi</small>
+                </a>
+
+            </div>
+
+            <div class="cerita">
+
+                <h3 id="sd">Kisah Sekolahku</h3>
+
+                <p>
+                    Perjalanan pendidikan saya dimulai
+                    dari bangku Sekolah Dasar, kemudian
+                    berlanjut ke SMP dan SMA, hingga
+                    sekarang melanjutkan kuliah di
+                    Universitas PGRI Madiun.
+
+                    Masa sekolah dan perkuliahan
+                    memberikan banyak pengalaman,
+                    mulai dari bertemu teman baru,
+                    mengikuti berbagai kegiatan,
+                    sampai menghadapi tugas dan
+                    tantangan yang berbeda.
+
+                    Sekarang saya masih menjalani
+                    perjalanan sebagai mahasiswa
+                    Teknik Informatika dan terus
+                    menambah pengalaman selama kuliah.
+                </p>
+
+                <h3 id="smp">Pendidikan SMP</h3>
+                <p>
+                    Masa SMP menjadi bagian dari
+                    perjalanan saya dalam belajar
+                    dan mengembangkan diri.
+                </p>
+
+                <h3 id="smk">Pendidikan SMK</h3>
+                <p>
+                    Pada masa SMK saya mendapatkan
+                    banyak pengalaman dan pengetahuan
+                    baru sebagai bekal melanjutkan
+                    pendidikan.
+                </p>
+
+                <h3 id="s1">Pendidikan S1</h3>
+                <p>
+                    Saat ini saya menempuh pendidikan
+                    S1 Teknik Informatika di
+                    Universitas PGRI Madiun.
+                </p>
+
+            </div>
+
+            <!-- KONTAK -->
+            <div class="kontak" id="kontak">
+                <h3>Hubungi Saya</h3>
+                <p>Terima kasih telah mengunjungi website portofolio saya.</p>
+                <p>Mahasiswa Teknik Informatika - Universitas PGRI Madiun</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        &copy; 2026 WEB PORTOFOLIO TUGAS PRAKTIKUM MODUL 5
+        | ALL RIGHTS RESERVED
+    </div>
+
+</body>
+</html>
