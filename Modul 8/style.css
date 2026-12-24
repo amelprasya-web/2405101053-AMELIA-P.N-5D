@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: #f6f2f2; color: #2b2224; }
+
+.judul { text-align: center; color: #fff; padding: 32px 16px; border-bottom: 4px solid; }
+.judul h2 { font-size: 1rem; margin-top: 6px; }
+.judul p  { font-size: .85rem; margin-top: 4px; opacity: .85; }
+
+/* warna tiap halaman */
+.perpustakaan { background: linear-gradient(120deg, #2b0508, #b4132b); border-color: #e32636; }
+.klinik       { background: linear-gradient(120deg, #04302a, #0f7d68); border-color: #22b893; }
+.service      { background: linear-gradient(120deg, #07152f, #1d4fa8); border-color: #3b82f6; }
+.perpustakaan ~ .container { --utama: #670b18; --selang: #fbf0f1; }
+.klinik ~ .container       { --utama: #0a5446; --selang: #edf8f5; }
+.service ~ .container      { --utama: #12346e; --selang: #eef3fc; }
+
+.container { max-width: 1000px; margin: 28px auto; padding: 0 16px; }
+.container h3 { color: var(--utama); margin-bottom: 14px; }
+.table-wrapper { overflow-x: auto; border-radius: 10px; background: #fff; box-shadow: 0 4px 14px #0001; }
+.table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+.table th, .table td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+.table th { background: var(--utama); color: #fff; white-space: nowrap; }
+.table tr:nth-child(even) { background: var(--selang); }
