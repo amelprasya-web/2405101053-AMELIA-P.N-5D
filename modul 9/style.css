@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+.judul {
+    background: hsl(82, 97%, 73%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table th {
+    background: hsl(82, 94%, 81%);
+    color: white;
+}
+
+.table th, .table td {
+    padding: 10px;
+    text-align: left;
+}
+
+.table tr:nth-child(even) {
+    background: #f2f2f2;
+}
